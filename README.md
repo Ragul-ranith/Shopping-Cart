@@ -33,7 +33,7 @@ You can preview the app locally after cloning the repository.
 
 1. **Clone the repository**  
 ```bash
-git clone https://github.com/yourusername/react-shopping-app.git
+git clonehttps://github.com/Ragul-ranith/Shopping-Cart.git
 cd react-shopping-app
 Install dependencies
 
